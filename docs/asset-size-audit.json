@@ -1,0 +1,252 @@
+[
+  {
+    "file": "activities/creative-art.webp",
+    "before": 104450,
+    "after": 57036,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "activities/creative-art-960.webp",
+    "variant_bytes": 35958
+  },
+  {
+    "file": "activities/indian-quiz.webp",
+    "before": 132580,
+    "after": 71974,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "activities/indian-quiz-960.webp",
+    "variant_bytes": 45272
+  },
+  {
+    "file": "activities/indian-science.webp",
+    "before": 135396,
+    "after": 98514,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1536x1024",
+    "variant": "activities/indian-science-960.webp",
+    "variant_bytes": 49628
+  },
+  {
+    "file": "activities/indian-sports.webp",
+    "before": 303776,
+    "after": 171398,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "activities/indian-sports-960.webp",
+    "variant_bytes": 103698
+  },
+  {
+    "file": "activities/music-circle.webp",
+    "before": 147088,
+    "after": 81328,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "activities/music-circle-960.webp",
+    "variant_bytes": 51974
+  },
+  {
+    "file": "activities/outdoor-teamwork.webp",
+    "before": 302354,
+    "after": 161324,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "activities/outdoor-teamwork-960.webp",
+    "variant_bytes": 95392
+  },
+  {
+    "file": "activities/reading-together.webp",
+    "before": 208984,
+    "after": 109792,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "activities/reading-together-960.webp",
+    "variant_bytes": 66864
+  },
+  {
+    "file": "activities/science-discovery.webp",
+    "before": 195148,
+    "after": 99642,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "activities/science-discovery-960.webp",
+    "variant_bytes": 60584
+  },
+  {
+    "file": "activities/varied-art.webp",
+    "before": 236136,
+    "after": 171600,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1536x1024",
+    "variant": "activities/varied-art-960.webp",
+    "variant_bytes": 76630
+  },
+  {
+    "file": "activities/varied-music.webp",
+    "before": 148202,
+    "after": 75942,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "activities/varied-music-960.webp",
+    "variant_bytes": 47262
+  },
+  {
+    "file": "activities/varied-quiz.webp",
+    "before": 178676,
+    "after": 93284,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "activities/varied-quiz-960.webp",
+    "variant_bytes": 58682
+  },
+  {
+    "file": "activities/varied-reading.webp",
+    "before": 193666,
+    "after": 141398,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1536x1024",
+    "variant": "activities/varied-reading-960.webp",
+    "variant_bytes": 66116
+  },
+  {
+    "file": "activities/varied-science.webp",
+    "before": 152332,
+    "after": 82228,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "activities/varied-science-960.webp",
+    "variant_bytes": 51444
+  },
+  {
+    "file": "activities/varied-sports.webp",
+    "before": 281128,
+    "after": 154606,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "activities/varied-sports-960.webp",
+    "variant_bytes": 93446
+  },
+  {
+    "file": "banners/ingenium-banner-02.webp",
+    "before": 102212629,
+    "after": 81122,
+    "original_format": "JPEG",
+    "original_dimensions": "30000x11250",
+    "dimensions": "1920x720",
+    "variant": "banners/ingenium-banner-02-960.webp",
+    "variant_bytes": 24702
+  },
+  {
+    "file": "banners/ingenium-curiosity.webp",
+    "before": 108668,
+    "after": 63300,
+    "original_format": "WEBP",
+    "original_dimensions": "1672x941",
+    "dimensions": "1536x864",
+    "variant": "banners/ingenium-curiosity-960.webp",
+    "variant_bytes": 32286
+  },
+  {
+    "file": "branding/favicon.webp",
+    "before": 2768,
+    "after": 2768,
+    "original_format": "WEBP",
+    "original_dimensions": "64x64",
+    "dimensions": "64x64",
+    "variant": null,
+    "variant_bytes": 0
+  },
+  {
+    "file": "branding/ingenium-inu-mascot.webp",
+    "before": 45090,
+    "after": 45090,
+    "original_format": "WEBP",
+    "original_dimensions": "783x1024",
+    "dimensions": "783x1024",
+    "variant": null,
+    "variant_bytes": 0
+  },
+  {
+    "file": "branding/ingenium-logo.webp",
+    "before": 26386,
+    "after": 26386,
+    "original_format": "WEBP",
+    "original_dimensions": "523x432",
+    "dimensions": "523x432",
+    "variant": null,
+    "variant_bytes": 0
+  },
+  {
+    "file": "branding/ingenium-school-logo.webp",
+    "before": 3730,
+    "after": 3730,
+    "original_format": "WEBP",
+    "original_dimensions": "422x108",
+    "dimensions": "422x108",
+    "variant": null,
+    "variant_bytes": 0
+  },
+  {
+    "file": "branding/ingenium-world-school-logo.webp",
+    "before": 77856,
+    "after": 77856,
+    "original_format": "WEBP",
+    "original_dimensions": "1023x762",
+    "dimensions": "1023x762",
+    "variant": null,
+    "variant_bytes": 0
+  },
+  {
+    "file": "campus/daycare-play.webp",
+    "before": 191788,
+    "after": 101618,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "campus/daycare-play-960.webp",
+    "variant_bytes": 61550
+  },
+  {
+    "file": "campus/indian-daycare.webp",
+    "before": 179024,
+    "after": 99882,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "campus/indian-daycare-960.webp",
+    "variant_bytes": 62180
+  },
+  {
+    "file": "campus/varied-daycare.webp",
+    "before": 197922,
+    "after": 106594,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "campus/varied-daycare-960.webp",
+    "variant_bytes": 65632
+  },
+  {
+    "file": "campus/varied-spaces.webp",
+    "before": 283572,
+    "after": 148772,
+    "original_format": "WEBP",
+    "original_dimensions": "1536x1024",
+    "dimensions": "1280x853",
+    "variant": "campus/varied-spaces-960.webp",
+    "variant_bytes": 87908
+  }
+]

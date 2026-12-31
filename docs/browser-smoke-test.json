@@ -1,0 +1,180 @@
+{
+  "routes": [
+    [
+      "/",
+      "Discovering Potentials.\nInspiring Excellence.",
+      "Ingenium Schools | Discovering Potentials. Inspiring Excellence."
+    ],
+    [
+      "/about-us",
+      "Where Education Comes Alive!",
+      "Our Story | Ingenium Schools"
+    ],
+    [
+      "/admissions",
+      "Their next chapter starts with you.",
+      "Admissions | Ingenium Schools"
+    ],
+    [
+      "/campus-visits",
+      "Experience Ingenium in person.",
+      "Campus Visits | Ingenium Schools"
+    ],
+    [
+      "/curriculum",
+      "Learning that connects to life.",
+      "Curriculum | Ingenium Schools"
+    ],
+    [
+      "/find-a-school",
+      "A new beginning, closer to home.",
+      "Find a School | Ingenium Schools"
+    ],
+    [
+      "/franchise",
+      "Build a Future. Inspire a Generation.",
+      "Franchise Opportunities | Ingenium Schools"
+    ],
+    [
+      "/gallery",
+      "A glimpse into their everyday wonder.",
+      "Campus Gallery | Ingenium Schools"
+    ],
+    [
+      "/our-approach",
+      "Curiosity today. Confidence for life.",
+      "Our Approach | Ingenium Schools"
+    ],
+    [
+      "/our-mission",
+      "Nurturing minds. Inspiring futures.",
+      "Vision & Mission | Ingenium Schools"
+    ],
+    [
+      "/programmes",
+      "Every stage. A world of possibility.",
+      "Our Programmes | Ingenium Schools"
+    ],
+    [
+      "/resources",
+      "A little guidance for the journey.",
+      "Parent Resources | Ingenium Schools"
+    ],
+    [
+      "/student-life",
+      "Room to discover who you can be.",
+      "Student Life | Ingenium Schools"
+    ],
+    [
+      "/team",
+      "The people behind the possibilities.",
+      "Leadership & Team | Ingenium Schools"
+    ],
+    [
+      "/programmes/foundation-school",
+      "Ingenium Foundation School",
+      "Ingenium Foundation School | Ingenium Schools"
+    ],
+    [
+      "/programmes/world-school",
+      "Ingenium World School",
+      "Ingenium World School | Ingenium Schools"
+    ],
+    [
+      "/programmes/daycare",
+      "Ingenium Daycare",
+      "Ingenium Daycare | Ingenium Schools"
+    ],
+    [
+      "/nonexistent",
+      "Page not found",
+      "Page not found | Ingenium Schools"
+    ],
+    [
+      "/programmes/nonexistent",
+      "Programme not found",
+      "Page not found | Ingenium Schools"
+    ]
+  ],
+  "metrics": {
+    "desktop_initial": {
+      "lcp_ms": 836,
+      "resources": [
+        {
+          "name": "index-qipCmHx0.js",
+          "bytes": 74502,
+          "duration": 65
+        },
+        {
+          "name": "index-BU30YRDa.css",
+          "bytes": 10340,
+          "duration": 55
+        },
+        {
+          "name": "HomePage-BebE4fSK.js",
+          "bytes": 5171,
+          "duration": 19
+        },
+        {
+          "name": "EnquiryForm-BxuK4tNr.js",
+          "bytes": 48724,
+          "duration": 47
+        },
+        {
+          "name": "SchoolExperiences-D36rRCTu.js",
+          "bytes": 9890,
+          "duration": 13
+        },
+        {
+          "name": "ingenium-world-school-logo.webp",
+          "bytes": 78156,
+          "duration": 24
+        },
+        {
+          "name": "ingenium-banner-02.webp",
+          "bytes": 81422,
+          "duration": 30
+        },
+        {
+          "name": "varied-art-960.webp",
+          "bytes": 76930,
+          "duration": 19
+        },
+        {
+          "name": "indian-science-960.webp",
+          "bytes": 49928,
+          "duration": 19
+        },
+        {
+          "name": "indian-daycare-960.webp",
+          "bytes": 62480,
+          "duration": 23
+        },
+        {
+          "name": "varied-reading-960.webp",
+          "bytes": 66416,
+          "duration": 31
+        }
+      ],
+      "js_bytes": 138287,
+      "banner": "http://127.0.0.1:4175/assets/banners/ingenium-banner-02.webp"
+    },
+    "mobile": {
+      "banner": "http://127.0.0.1:4175/assets/banners/ingenium-banner-02-960.webp",
+      "naturalWidth": 389,
+      "viewport": 390,
+      "scrollWidth": 390
+    }
+  },
+  "checks": [
+    "autoplay changes slide",
+    "manual select; pause; outgoing slide released",
+    "autoplay stops when hero is offscreen",
+    "gallery filter and dialog",
+    "school directory URL search",
+    "franchise form submission (mock API)",
+    "admission form submission (mock API)",
+    "mobile menu and reduced motion"
+  ],
+  "errors": []
+}
