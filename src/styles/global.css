@@ -2764,3 +2764,268 @@ h2 {
     font-size: 21px;
   }
 }
+/* =========================================
+   CINEMATIC HERO SECTION
+========================================= */
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+  width: 100%;
+  height: clamp(610px, 80vh, 800px);
+  max-height: none;
+  overflow: hidden;
+  background: #005b5e;
+}
+
+/* Carousel background images */
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.hero-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 75% center;
+}
+
+/* Consistent cinematic teal gradient */
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+
+  background: linear-gradient(
+    90deg,
+    #003638 0%,
+    rgba(0, 63, 66, 0.98) 18%,
+    rgba(0, 73, 76, 0.94) 32%,
+    rgba(0, 91, 94, 0.72) 45%,
+    rgba(0, 91, 94, 0.25) 60%,
+    rgba(0, 91, 94, 0.03) 80%,
+    transparent 100%
+  );
+}
+
+/* Decorative curved wave */
+
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  left: -8%;
+  bottom: -120px;
+
+  width: 58%;
+  height: 210px;
+
+  border-top: 2px solid rgba(130, 221, 220, 0.4);
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    rgba(0, 91, 94, 0.1),
+    rgba(64, 180, 185, 0.35)
+  );
+
+  transform: rotate(-7deg);
+  pointer-events: none;
+}
+
+/* Hero content */
+
+.hero .hero-content {
+  position: relative;
+  z-index: 3;
+
+  width: 50%;
+  max-width: 760px;
+  margin-left: max(40px, 4.2vw);
+  padding: 110px 0 75px;
+}
+
+/* Welcome text */
+
+.hero-content .eyebrow {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  line-height: 1.5;
+  color: #f4ce83;
+  margin-bottom: 24px;
+}
+
+/* Main heading */
+
+.hero-content h1 {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 3.85vw, 68px);
+  font-weight: 600;
+  line-height: 1.16;
+  letter-spacing: -0.8px;
+  word-spacing: 2px;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.hero-content h1 em,
+.hero-content h1 span {
+  color: #f4ce83;
+}
+
+/* Hero description */
+
+.hero-content > p:not(.eyebrow) {
+  font-family: var(--font-sans);
+  font-size: clamp(16px, 1.2vw, 20px);
+  line-height: 1.65;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.95);
+  max-width: 580px;
+}
+
+/* CTA buttons */
+
+.hero-content .hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.hero-content .hero-buttons a {
+  border-radius: 100px;
+  padding: 16px 28px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* Admission button */
+
+.hero-content .hero-buttons a:first-child {
+  background: #f4ce83;
+  color: #003638;
+  border-color: #f4ce83;
+}
+
+/* Plan a Visit button */
+
+.hero-content .hero-buttons a:nth-child(2) {
+  background: transparent;
+  border: 1.5px solid #ffffff;
+  color: #ffffff;
+}
+
+/* Pagination container */
+
+.hero .hero-bottom {
+  z-index: 4;
+  bottom: 24px;
+  width: 100%;
+}
+
+/* Circular pagination dots */
+
+.hero .slide-dot::after {
+  width: 11px;
+  height: 11px;
+  background: #ffffff;
+  border: none;
+  border-radius: 50%;
+}
+
+.hero .slide-dot.active::after {
+  background: #f4ce83;
+  transform: scale(1.35);
+}
+
+/* Faster crossfade */
+
+.hero-slide.entering {
+  animation: hero-crossfade 0.5s ease-in-out both;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .hero .hero-content {
+    width: 55%;
+    margin-left: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .hero-content .hero-buttons a {
+    font-size: 14px;
+    padding: 13px 22px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 800px) {
+  .hero {
+    height: auto;
+    min-height: 760px;
+    align-items: flex-end;
+  }
+
+  .hero-slide img {
+    height: 55%;
+    object-position: center;
+  }
+
+  .hero::after {
+    background: linear-gradient(
+      180deg,
+      rgba(0, 54, 56, 0.6) 0%,
+      transparent 22%,
+      transparent 32%,
+      #005b5e 55%,
+      #003638 100%
+    );
+  }
+
+  .hero::before {
+    display: none;
+  }
+
+  .hero .hero-content {
+    width: calc(100% - 40px);
+    max-width: none;
+    margin: 0 20px;
+    padding: 0 0 100px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(30px, 7.5vw, 44px);
+  }
+
+  .hero-content > p:not(.eyebrow) {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .hero-content .hero-buttons {
+    gap: 12px;
+  }
+
+  .hero-content .hero-buttons a {
+    font-size: 13px;
+    padding: 13px 19px;
+  }
+}
