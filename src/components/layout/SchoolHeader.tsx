@@ -11,9 +11,7 @@ export function SchoolHeader() {
     <header className={path === "/" ? "site-header over-banner" : "site-header"}>
       <div className="nav-wrap">
         <a href="/" aria-label="Ingenium Schools home" className="brand">
-          <ResponsiveImage src={logo.url} width="523"
-            height="432"
-            alt="Ingenium World School" />
+          <ResponsiveImage src={logo.url} width="523" height="432" alt="Ingenium World School" />
         </a>
         <nav aria-label="Main navigation" className={open ? "navigation open" : "navigation"}>
           <a href="/" className={path === "/" ? "active" : undefined}>
